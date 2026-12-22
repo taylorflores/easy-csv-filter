@@ -1,0 +1,13 @@
+# taylorflores local ignores (6f644c)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
+.ruff_cache/
+.mypy_cache/
