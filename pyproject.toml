@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easy-csv-filter"
+version = "0.2.2"
+description = "Lightweight Python CLI utility (6f644c) for csv filter with clean stdout formatting."
+authors = [{ name = "taylorflores" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
